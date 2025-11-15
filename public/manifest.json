@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Clear Language Translator",
+  "version": "1.0.0",
+  "description": "Переводит выделенный текст на ясный язык",
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://cl.where-pizza.ru/*"
+  ],
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+#clear-language-tooltip-root {
+  all: initial;
+  position: fixed;
+  z-index: 999999;
+}
+
+#clear-language-tooltip-root *,
+#clear-language-tooltip-root *::before,
+#clear-language-tooltip-root *::after {
+  box-sizing: border-box;
+}
